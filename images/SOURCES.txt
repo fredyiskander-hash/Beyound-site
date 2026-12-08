@@ -1,0 +1,15 @@
+Swap these photos by replacing the file and keeping the same filename, then update the alt text on the matching <img> in index.html.
+
+Community outings — images/community-outings.webp
+Four friends on a seaside boardwalk, including a person using a wheelchair.
+Source: https://www.pexels.com/photo/friends-smiling-for-a-groupie-photo-8777820/
+Photographer: Kampus Production
+Licence: Pexels Licence. Free for commercial use. Attribution is not required.
+https://www.pexels.com/license/
+
+New friends — images/new-friends.webp
+A group of friends laughing together over coffee in a cafe.
+Source: https://www.pexels.com/photo/group-of-friends-bonding-together-in-a-cafe-4920887/
+Photographer: RDNE Stock project
+Licence: Pexels Licence. Free for commercial use. Attribution is not required.
+https://www.pexels.com/license/

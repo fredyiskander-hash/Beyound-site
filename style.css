@@ -342,7 +342,27 @@ footer .fine { margin-top: 40px; font-size: 0.82rem; color: var(--ink-soft); bor
   overflow: hidden;
 }
 .collage .tile:hover { transform: scale(1.04) rotate(0deg) !important; z-index: 10; }
-.collage .tile span { background: rgba(11,46,58,0.55); padding: 5px 10px; border-radius: 999px; }
+.collage .tile span { position: relative; z-index: 2; background: rgba(11,46,58,0.55); padding: 5px 10px; border-radius: 999px; }
+/* Photo tiles: real <img> so alt text works, with the same scrim as the other collage photos. */
+.collage .tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  z-index: 0;
+}
+.collage .tile.photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(11,46,58,.1), rgba(11,46,58,.55));
+  z-index: 1;
+  pointer-events: none;
+}
+.collage .tile.t1 img { object-position: center 42%; }
+.collage .tile.t4 img { object-position: center 38%; }
 .t1 { width: 62%; height: 62%; top: 0; left: 0; background: linear-gradient(160deg, var(--teal-deep), var(--teal-light)); transform: rotate(-2deg); z-index: 3; }
 .t2 { width: 42%; height: 46%; top: 6%; right: 0; background: linear-gradient(160deg, var(--marigold), var(--marigold-deep)); transform: rotate(3deg); z-index: 2; }
 .t3 { width: 46%; height: 40%; bottom: 0; right: 8%; background: linear-gradient(160deg, var(--ink), var(--ink-soft)); transform: rotate(-1deg); z-index: 1; }
