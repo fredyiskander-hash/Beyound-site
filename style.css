@@ -171,6 +171,9 @@ header.site-header {
 .logo img {
   height: 48px;
   width: auto;
+  max-width: none;
+  aspect-ratio: 856 / 469;
+  object-fit: contain;
 }
 
 .nav-links {
@@ -424,12 +427,15 @@ footer a { color: var(--teal-light); text-decoration: none; }
 footer a:hover { color: #fff; }
 footer .foot-logo {
   display: inline-block;
-  background: #fff;
-  border-radius: 12px;
-  padding: 8px 12px;
   margin-bottom: 14px;
 }
-footer .foot-logo img { height: 42px; width: auto; }
+footer .foot-logo img {
+  height: 48px;
+  width: auto;
+  max-width: none;
+  aspect-ratio: 856 / 469;
+  object-fit: contain;
+}
 footer .fine {
   margin-top: 36px;
   font-size: 0.86rem;
@@ -548,40 +554,86 @@ footer .fine {
   box-shadow: 0 16px 36px rgba(0,0,0,0.28);
   transition: transform 0.25s ease;
   overflow: hidden;
+  background-color: #0d3d4a;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 }
 .collage .tile:hover { transform: scale(1.04) rotate(0deg) !important; z-index: 10; }
 .collage .tile span {
   position: relative;
   z-index: 2;
-  background: rgba(11,46,58,0.62);
+  max-width: 100%;
+  background: rgba(11,46,58,0.72);
   padding: 6px 12px;
   border-radius: 999px;
+  line-height: 1.25;
 }
-.collage .tile img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  z-index: 0;
+.t1 {
+  width: 62%;
+  height: 62%;
+  top: 0;
+  left: 0;
+  transform: rotate(-2deg);
+  z-index: 3;
+  background-image: linear-gradient(rgba(11,46,58,.08), rgba(11,46,58,.55)), url("images/community-outings.webp");
+  background-position: center 35%;
 }
-.collage .tile.photo::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(rgba(11,46,58,.08), rgba(11,46,58,.58));
+.t2 {
+  width: 42%;
+  height: 46%;
+  top: 6%;
+  right: 0;
+  transform: rotate(3deg);
+  z-index: 2;
+  background-image: linear-gradient(rgba(11,46,58,.08), rgba(11,46,58,.55)), url("images/life-skills.jpg");
+  background-position: center;
+}
+.t3 {
+  width: 46%;
+  height: 40%;
+  bottom: 0;
+  right: 8%;
+  transform: rotate(-1deg);
   z-index: 1;
+  background-image: linear-gradient(rgba(11,46,58,.08), rgba(11,46,58,.55)), url("images/one-to-one.jpg");
+  background-position: center;
 }
-.t1 { width: 62%; height: 62%; top: 0; left: 0; transform: rotate(-2deg); z-index: 3; }
-.t1 img { object-position: center 35%; }
-.t2 { width: 42%; height: 46%; top: 6%; right: 0; transform: rotate(3deg); z-index: 2; }
-.t3 { width: 46%; height: 40%; bottom: 0; right: 8%; transform: rotate(-1deg); z-index: 1; }
-.t4 { width: 34%; height: 34%; bottom: 4%; left: 6%; transform: rotate(2deg); z-index: 2; }
-.t4 img { object-position: center 40%; }
+.t4 {
+  width: 34%;
+  height: 34%;
+  bottom: 4%;
+  left: 6%;
+  transform: rotate(2deg);
+  z-index: 2;
+  background-image: linear-gradient(rgba(11,46,58,.08), rgba(11,46,58,.55)), url("images/new-friends.webp");
+  background-position: center 40%;
+}
 
 @media (max-width: 900px) {
-  .collage { height: 300px; }
+  .collage {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .collage .tile,
+  .t1, .t2, .t3, .t4 {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: auto;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    transform: none;
+  }
+  .collage .tile:hover { transform: none !important; }
+  .collage .tile span {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+  }
 }
 
 /* ---------- Reveal motion ---------- */
