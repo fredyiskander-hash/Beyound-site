@@ -573,10 +573,12 @@ footer .fine {
   background: linear-gradient(rgba(11,46,58,.08), rgba(11,46,58,.58));
   z-index: 1;
 }
-.t1 { width: 62%; height: 62%; top: 0; left: 0; background: linear-gradient(160deg, var(--teal), var(--sky)); transform: rotate(-2deg); z-index: 3; }
+.t1 { width: 62%; height: 62%; top: 0; left: 0; transform: rotate(-2deg); z-index: 3; }
+.t1 img { object-position: center 35%; }
 .t2 { width: 42%; height: 46%; top: 6%; right: 0; transform: rotate(3deg); z-index: 2; }
 .t3 { width: 46%; height: 40%; bottom: 0; right: 8%; transform: rotate(-1deg); z-index: 1; }
-.t4 { width: 34%; height: 34%; bottom: 4%; left: 6%; background: linear-gradient(160deg, var(--sky), var(--teal-deep)); transform: rotate(2deg); z-index: 2; }
+.t4 { width: 34%; height: 34%; bottom: 4%; left: 6%; transform: rotate(2deg); z-index: 2; }
+.t4 img { object-position: center 40%; }
 
 @media (max-width: 900px) {
   .collage { height: 300px; }
